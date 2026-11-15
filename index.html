@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071114">
+  <title>Animated Checkbox UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Animated Checkbox UI</h1>
+    <section class="showcase" aria-label="Animated checkbox examples">
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Checkmark Draw</h2><p>Animated checkmark stroke</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Checkmark Draw">
+            <span class="box draw"><i></i></span>
+          </label>
+        </div>
+        <pre class="code"><code>.draw::after {
+  border: solid #00e5ff;
+  transform: scale(0);
+}
+
+input:checked + .draw::after {
+  transform: scale(1);
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Neon Glow</h2><p>Glowing active state</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Neon Glow">
+            <span class="box glow"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .glow {
+  background: #00ffd0;
+  box-shadow: 0 0 25px #00ffd0;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Slide Fill</h2><p>Sliding fill animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Slide Fill">
+            <span class="box slide"></span>
+          </label>
+        </div>
+        <pre class="code"><code>.slide::after {
+  left: -100%;
+}
+
+input:checked + .slide::after {
+  left: 0;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Scale Pop</h2><p>Pop scaling animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Scale Pop">
+            <span class="box scale"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .scale {
+  transform: scale(1.2);
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Rotate</h2><p>Rotation animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Rotate">
+            <span class="box rotate"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .rotate {
+  transform: rotate(180deg);
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Pulse</h2><p>Pulse click animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Pulse">
+            <span class="box pulse"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .pulse {
+  animation: pulse .45s;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Border Grow</h2><p>Expanding border animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Border Grow">
+            <span class="box border"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .border {
+  border: 6px solid #00aaff;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Circle Morph</h2><p>Square to circle animation</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Circle Morph">
+            <span class="box circle"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .circle {
+  border-radius: 50%;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Ripple</h2><p>Material ripple effect</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Ripple">
+            <span class="box ripple"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .ripple::after {
+  animation: ripple .45s;
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <h2>Gradient Fill</h2><p>Gradient active state</p>
+          <label class="checkbox-wrap">
+            <input type="checkbox" aria-label="Gradient Fill">
+            <span class="box gradient"></span>
+          </label>
+        </div>
+        <pre class="code"><code>input:checked + .gradient {
+  background: linear-gradient(45deg, #ff0080, #00e5ff);
+}</code><button class="copy" type="button">Copy CSS</button></pre>
+      </article>
+    </section>
+    <p class="footer">10 CSS CHECKBOX ANIMATIONS · HTML + CSS + JAVASCRIPT</p>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
